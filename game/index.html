@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Tide Duels — a card game of ember, tide, thorn and star</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage" class="stage">
+  <header id="topbar" class="topbar"></header>
+  <main id="table" class="table" aria-label="Duel table">
+    <section id="enemy-zone" class="zone enemy-zone"></section>
+    <section id="arena" class="arena"></section>
+    <section id="player-zone" class="zone player-zone"></section>
+  </main>
+  <div id="fx-layer" class="fx-layer" aria-hidden="true"></div>
+  <div id="overlay" class="overlay"></div>
+  <div id="toast" class="toast" role="status"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
